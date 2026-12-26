@@ -1,4 +1,4 @@
-"""Umbrella excuse, 200 gate, one sentence, shameless/reasonable. Stdlib only; writes entry.txt."""
+"""Umbrella's excuse, 200 gate, one sentence, shameless yet reasonable. Stdlib only; writes entry.txt."""
 import os
 from pathlib import Path
 
